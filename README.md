@@ -1,6 +1,10 @@
 # String-Arm-Ledger
 String-Arm-Ledger
 
+弦臂账簿
+
+银河系 ↔ 天琴座 · 十部系列 · 陈长权与汪栖禾
+
 # eCNH 与本系列
 
 eCNH 为仙女座华夏币。
